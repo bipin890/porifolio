@@ -3,8 +3,8 @@
 <head>
      <title>Bipin Thapa | Portfolio</title>
 
-<meta name="description" content="Official website of Bipin Thapa. Learn C Programming, C++, coding tutorials, projects and programming resources.">
-<meta name="keywords" content="Bipin Thapa, C Programming, C++, Programming Teacher, Coding, Developer, Nepal">
+<meta name="description" content="Bipin Thapa is a B.Sc. CSIT student at Mahendra Multiple Campus, Ghorahi, Dang, interested in computing, programming, and technology.">
+<meta name="keywords" content="Bipin Thapa, B.Sc. CSIT student, C programming, HTML, CSS, JavaScript, technology, Nepal">
 <meta name="author" content="Bipin Thapa">
 
    
@@ -12,8 +12,8 @@
     <link rel="shortcut icon" type="image/png" href="/logo.png">
     <link rel="apple-touch-icon" href="logo.png">
      
-<meta property="og:title" content="Bipin Thapa | C Programming Teacher & Developer">
-<meta property="og:description" content="Programming tutorials, projects and coding resources.">
+<meta property="og:title" content="Bipin Thapa | B.Sc. CSIT Student">
+<meta property="og:description" content="Academic background, technical knowledge, and personal projects.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.bipinthapa0.com.np">
     <meta charset="UTF-8" />
@@ -680,6 +680,15 @@
             transition: opacity 0.3s ease;
             background: radial-gradient(circle at var(--shine-x, 50%) var(--shine-y, 50%), rgba(255,255,255,0.06), transparent 60%);
         }
+
+
+        .projects-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; }
+        .project-card { padding:26px; display:flex; flex-direction:column; align-items:flex-start; min-height:230px; }
+        .project-kicker { color:var(--color-2); font-size:.7rem; letter-spacing:1px; text-transform:uppercase; margin-bottom:14px; }
+        .project-card h3 { font-family:'Space Grotesk',sans-serif; font-size:1.15rem; margin-bottom:10px; }
+        .project-card p { color:var(--text-secondary); font-size:.88rem; line-height:1.7; margin-bottom:20px; }
+        .project-card a { margin-top:auto; color:var(--color-3); font-size:.82rem; font-weight:600; }
+        @media (max-width:768px) { .projects-grid { grid-template-columns:1fr; } }
 
         /* ============================================================
                    ABOUT
@@ -1634,7 +1643,7 @@
 
         <ul class="nav-links" id="navLinks">
             <li><a href="#about">About</a></li>
-            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#projects">Projects</a></li>
             <li><a href="#education">Education</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a href="#interests">Interests</a></li>
@@ -1668,7 +1677,7 @@
             </h1>
 
             <p class="hero-desc hero-anim-content">
-                +2 Science Graduate · Currently pursuing BSc CSIT · Aspiring Web Developer &amp; Cybersecurity Enthusiast
+                B.Sc. CSIT Student · Learning Programming &amp; Computing
             </p>
 
             <div class="hero-location hero-anim-content">
@@ -1707,24 +1716,22 @@
             <div class="section-header anim-fade-up">
                 <span class="section-label"><i class='bx bx-user'></i> About Me</span>
                 <h2 class="section-head">Know Who <span class="gradient">I Am</span></h2>
-                <p class="section-desc">A passionate learner on a mission to build a career in technology.</p>
+                <p class="section-desc">A B.Sc. CSIT student documenting my education, technical learning, and personal projects.</p>
             </div>
 
             <div class="about-wrapper">
                 <div class="about-content glass-card tilt-card anim-fade-left">
                     <div class="tilt-shine"></div>
                     <p>
-                        I completed <strong>+2 Science</strong> at Adarsha Secondary School, Deupur, and am currently
-                        pursuing a <strong>Bachelor of Science in Computer Science and Information Technology (BSc CSIT)</strong>
-                        at Mahendra Multiple Campus, Dang. I have a strong passion for
-                        <strong style="color: var(--color-2);">Web Development</strong> and
-                        <strong style="color: var(--color-1);">Cybersecurity</strong>.
+                        I am currently studying <strong>Bachelor of Science in Computer Science and Information Technology (B.Sc. CSIT)</strong>
+                            at <strong>Mahendra Multiple Campus, Ghorahi, Dang</strong>, under Tribhuvan University.
+                            I completed my +2 Science with Computer Science in 2026 and my SEE in 2024.
+                            This website presents my academic background, current technical knowledge, and projects.
                     </p>
                     <p>
-                        Although I'm at the beginning of my professional journey, I'm a <strong>fast learner</strong> with 
-                        foundational skills in HTML, CSS, C, C++, and C#, and basic knowledge of Python and PHP.
-                        I am actively seeking opportunities to apply my knowledge, learn from industry experts, and contribute
-                        meaningfully to innovative projects.
+                        My current technical knowledge includes <strong>C programming, HTML, CSS, and JavaScript</strong>,
+                        along with exposure to <strong>PHP and MySQL</strong>. I use tools such as Visual Studio Code,
+                        Git, GitHub, and XAMPP while working on personal projects and continuing to build my foundations.
                     </p>
 
                     <div class="about-tags">
@@ -1754,6 +1761,35 @@
                     <div class="tilt-shine"></div>
                     <img src="myphoto.jpg" alt="Bipin Thapa"/>
                 </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- PROJECTS -->
+    <section id="projects">
+        <div class="container">
+            <div class="section-header anim-fade-up">
+                <span class="section-label"><i class='bx bx-folder-open'></i> Projects</span>
+                <h2 class="section-head">Selected <span class="gradient">Work</span></h2>
+                <p class="section-desc">Personal and academic projects I have worked on.</p>
+            </div>
+            <div class="projects-grid">
+                <article class="glass-card project-card anim-fade-up">
+                    <span class="project-kicker">Web application · Ongoing</span><h3>DIGI DIGITAL SEWA</h3>
+                    <p>A digital service management application project covering customer records, billing, payment tracking, inventory, and reports.</p>
+                    <a href="https://github.com/bipin890/DIGI-Service" target="_blank" rel="noopener noreferrer">View source <i class='bx bx-link-external'></i></a>
+                </article>
+                <article class="glass-card project-card anim-fade-up">
+                    <span class="project-kicker">Personal website</span><h3>Personal Portfolio</h3>
+                    <p>This website, built to present my education, technical knowledge, interests, and projects.</p>
+                    <a href="https://github.com/bipin890/porifolio" target="_blank" rel="noopener noreferrer">View source <i class='bx bx-link-external'></i></a>
+                </article>
+                <article class="glass-card project-card anim-fade-up">
+                    <span class="project-kicker">Technology website · Ongoing</span><h3>Bipin Tech Hub</h3>
+                    <p>A technology-focused website project for sharing learning resources, technology information, and digital services.</p>
+                    <a href="https://github.com/bipin890/bipin-tech-hub-website" target="_blank" rel="noopener noreferrer">View source <i class='bx bx-link-external'></i></a>
+                </article>
             </div>
         </div>
     </section>
@@ -1793,7 +1829,7 @@
                 <div class="gallery-item anim-scale-in tilt-card">
                     <div class="tilt-shine"></div>
                     <img src="tool.jpg" alt="Bipin Thapa Photo 5" loading="lazy"/>
-                    <div class="overlay"><span><i class='bx bx-camera'></i> Network Jammer</span></div>
+                    <div class="overlay"><span><i class='bx bx-camera'></i> Technology setup</span></div>
                 </div>
             </div>
         </div>
@@ -1816,7 +1852,7 @@
                     <button class="edu-toggle" id="edu-toggle-bsc" type="button" data-edu-details="edu-details-bsc" aria-haspopup="dialog" aria-controls="education-modal">
                         <span class="edu-year">Present</span>
                         <span class="edu-info">
-                            <span class="edu-info-title">Bachelor of Science in Computer Science and Information Technology (BSc CSIT)T</span>
+                            <span class="edu-info-title">Bachelor of Science in Computer Science and Information Technology (B.Sc. CSIT)</span>
                             <span class="school">Mahendra Multiple Campus, Dang</span>
                             <span class="date"><br>Currently pursuing · Expected completion: 2030</span>
                         </span>
@@ -1827,7 +1863,7 @@
                             <p><strong>Location:</strong> Ghorahi, Dang, Nepal</p>
                             <p><strong>Status:</strong> Currently pursuing</p>
                             <p><strong>Expected<br> completion:</strong> 2030</p>
-                            <p><strong>Goal:</strong> Develop networking skills for a cybersecurity career, building on my existing web development background.</p>
+                            <p><strong>Current status:</strong> B.Sc. CSIT student, first year.</p>
                     </template>
                 </div>
                 <div class="edu-item anim-fade-left tilt-card">
@@ -1912,20 +1948,20 @@
                 <div class="glass-card-sm skill-pill anim-pop-in tilt-card">
                     <div class="tilt-shine"></div>
                     <i class='bx bx-code-alt'></i>
-                    <h4>C++</h4>
-                    <p>Programming fundamentals</p>
+                    <h4>JavaScript</h4>
+                    <p>Fundamentals</p>
                 </div>
                 <div class="glass-card-sm skill-pill anim-pop-in tilt-card">
                     <div class="tilt-shine"></div>
                     <i class='bx bx-code-alt'></i>
-                    <h4>C#</h4>
-                    <p>Programming fundamentals</p>
+                    <h4>Git &amp; GitHub</h4>
+                    <p>Version control and repositories</p>
                 </div>
                 <div class="glass-card-sm skill-pill anim-pop-in tilt-card">
                     <div class="tilt-shine"></div>
                     <i class='bx bxl-python'></i>
-                    <h4>Python</h4>
-                    <p>Basic</p>
+                    <h4>MySQL</h4>
+                    <p>Database fundamentals</p>
                 </div>
                 <div class="glass-card-sm skill-pill anim-pop-in tilt-card">
                     <div class="tilt-shine"></div>
@@ -1936,32 +1972,32 @@
                 <div class="glass-card-sm skill-pill anim-pop-in tilt-card">
                     <div class="tilt-shine"></div>
                     <i class='bx bx-code'></i>
-                    <h4>Web Development</h4>
-                    <p>Frontend fundamentals</p>
+                    <h4>PHP</h4>
+                    <p>Basic exposure</p>
                 </div>
                 <div class="glass-card-sm skill-pill anim-pop-in tilt-card">
                     <div class="tilt-shine"></div>
                     <i class='bx bx-laptop'></i>
-                    <h4>MS Office Suite</h4>
-                    <p>Word, Excel, PowerPoint</p>
+                    <h4>XAMPP</h4>
+                    <p>Local development environment</p>
                 </div>
                 <div class="glass-card-sm skill-pill anim-pop-in tilt-card">
                     <div class="tilt-shine"></div>
                     <i class='bx bx-rocket'></i>
-                    <h4>Fast Learner</h4>
-                    <p>Quick to adapt &amp; grow</p>
+                    <h4>Visual Studio Code</h4>
+                    <p>Code editor</p>
                 </div>
                 <div class="glass-card-sm skill-pill anim-pop-in tilt-card">
                     <div class="tilt-shine"></div>
                     <i class='bx bx-brain'></i>
-                    <h4>Problem Solving</h4>
-                    <p>Analytical thinking</p>
+                    <h4>Vercel</h4>
+                    <p>Project deployment</p>
                 </div>
                 <div class="glass-card-sm skill-pill anim-pop-in tilt-card">
                     <div class="tilt-shine"></div>
                     <i class='bx bx-shield'></i>
-                    <h4>Cybersecurity</h4>
-                    <p>Enthusiast &amp; learner</p>
+                    <h4>GitHub Pages</h4>
+                    <p>Static website hosting</p>
                 </div>
             </div>
         </div>
@@ -2030,7 +2066,7 @@
                     </div>
                     <div class="contact-item">
                         <i class='bx bx-envelope'></i>
-                        <span>bipintech@icloud.com</span>
+                        <span>thapabipin271@gmail.com</span>
                     </div>
                     <div class="contact-item">
                         <i class='bx bx-map-pin'></i>
